@@ -1,0 +1,71 @@
+TEXAS FAMILY CODE - KEY SECTIONS
+
+DIVORCE (Chapter 6)
+§6.001 - Grounds for Divorce
+- Insupportability (no-fault)
+- Cruelty
+- Adultery
+- Conviction of felony
+- Abandonment
+- Living apart for 3+ years
+- Confinement in mental hospital
+
+§6.002 - Residency Requirements
+- Must be resident of Texas for 6 months
+- Must be resident of county for 90 days
+
+§6.003 - Waiting Period
+- 60-day waiting period from filing to final decree
+- Can be waived in cases of family violence
+
+CHILD CUSTODY (Chapter 153)
+§153.001 - Best Interest of Child
+- Emotional and physical needs
+- Emotional and physical danger
+- Parental abilities
+- Programs available to assist parents
+- Plans for child by parents
+- Stability of home
+- Acts or omissions of parent
+- Any excuse for acts or omissions
+
+§153.002 - Joint Managing Conservatorship
+- Both parents have equal rights and duties
+- Court may designate primary residence
+- Must be in child's best interest
+
+§153.003 - Sole Managing Conservatorship
+- One parent has exclusive rights
+- Other parent has limited rights
+- Awarded when joint managing not in best interest
+
+CHILD SUPPORT (Chapter 154)
+§154.001 - Child Support Guidelines
+- Based on net monthly resources
+- Percentage varies by number of children
+- 1 child: 20%
+- 2 children: 25%
+- 3 children: 30%
+- 4 children: 35%
+- 5+ children: 40%
+
+§154.062 - Net Monthly Resources
+- Gross income minus taxes
+- Social security deductions
+- Union dues
+- Health insurance premiums
+
+PROPERTY DIVISION (Chapter 7)
+§7.001 - Just and Right Division
+- Community property divided equitably
+- Separate property remains separate
+- Factors considered:
+  - Fault in breakup
+  - Future earning capacity
+  - Education and training
+  - Age and health
+  - Length of marriage
+
+§7.002 - Characterization of Property
+- Community property: acquired during marriage
+- Separate property: owned before marriage or received as gift/inheritance 

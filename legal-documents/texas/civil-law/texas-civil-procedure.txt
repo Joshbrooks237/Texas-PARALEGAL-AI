@@ -1,0 +1,80 @@
+TEXAS RULES OF CIVIL PROCEDURE - KEY RULES
+
+FILING REQUIREMENTS
+Rule 21 - Filing and Service
+- Original petition filed with clerk
+- Service by certified mail, personal service, or publication
+- Proof of service required
+
+Rule 22 - Commencement of Suit
+- Suit begins when petition filed
+- Clerk issues citation
+- Service must be completed within 90 days
+
+PLEADINGS
+Rule 45 - Pleadings
+- Must be in writing
+- Signed by attorney or party
+- Contain clear statement of claim
+
+Rule 47 - Claims for Relief
+- Must state relief sought
+- Include damages amount if applicable
+- Specify court costs
+
+DISCOVERY
+Rule 190 - Discovery Limitations
+- Level 1: $100,000 or less
+- Level 2: $100,000-$250,000
+- Level 3: Over $250,000
+
+Rule 192 - Scope of Discovery
+- Relevant to subject matter
+- Not privileged
+- Reasonably calculated to lead to admissible evidence
+
+Rule 193 - Written Discovery
+- Interrogatories
+- Requests for production
+- Requests for admission
+
+TRIAL PROCEDURE
+Rule 248 - Jury Trial
+- Right to jury trial in civil cases
+- 6 or 12 jurors
+- Unanimous verdict required
+
+Rule 277 - Jury Instructions
+- Court provides written instructions
+- Parties may submit proposed instructions
+- Objections must be timely
+
+JUDGMENTS
+Rule 301 - Judgments
+- Must be in writing
+- Signed by judge
+- Entered in minutes
+
+Rule 329 - Motion for New Trial
+- Must be filed within 30 days
+- Extends time for appeal
+- Grounds: new evidence, jury misconduct, etc.
+
+APPEALS
+Rule 356 - Notice of Appeal
+- Must be filed within 30 days
+- Extends to 90 days with motion for new trial
+- Filing fee required
+
+Rule 357 - Record on Appeal
+- Clerk's record
+- Reporter's record
+- Must be requested within time limits
+
+SMALL CLAIMS
+Rule 500 - Small Claims Court
+- Claims up to $20,000
+- Simplified procedure
+- No discovery
+- No jury trial
+- Limited appeal rights 
